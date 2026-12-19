@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Student project portfolio for STOPLINE smart parking assistance by Rida Rizwan.">
+<title>Rida Rizwan | STOPLINE Project Portfolio</title>
+<style>
+:root{--bg:#080d0b;--panel:#111a16;--panel2:#15221b;--text:#f4f7f3;--muted:#aab7ad;--green:#b6ff3b;--line:#ffffff20;--amber:#ffbd45;--red:#ff5263;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080d0beF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;letter-spacing:.16em;font-size:20px}.brand span{color:var(--green)}
+.navlinks{display:flex;gap:24px;align-items:center;font-size:13px;color:var(--muted)}
+.navlinks a:hover{color:var(--green)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px}
+.hero{min-height:78vh;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#29402b80,transparent 48%)}
+.hero:after{content:"";position:absolute;right:-120px;top:10%;width:520px;height:520px;border:1px solid #b6ff3b30;border-radius:50%;box-shadow:0 0 0 45px #b6ff3b08,0 0 0 90px #b6ff3b05}
+.eyebrow{color:var(--green);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:800;letter-spacing:-.035em}
+h1{font-size:clamp(48px,8vw,94px);max-width:850px;margin:18px 0}
+h1 em{font-style:normal;color:var(--green)}h2{font-size:clamp(34px,5vw,58px);margin:12px 0 20px}
+h3{font-size:22px;margin-bottom:10px}
+.hero p,.lead{max-width:650px;color:var(--muted);font-size:18px}
+.hero-content{position:relative;z-index:2;padding:90px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 22px;background:var(--green);color:#0b110c;font-weight:800;font-size:13px;letter-spacing:.06em;border:1px solid var(--green)}
+.btn.secondary{background:transparent;color:var(--text);border-color:#ffffff55}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:45px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.meta strong{display:block;color:white;font-size:22px;letter-spacing:0}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.section-intro{max-width:720px;margin-bottom:34px}.section-intro p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{padding:26px;background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:12px}
+.card p{margin:0;color:var(--muted)}.number{color:var(--green);font-size:12px;letter-spacing:.18em;font-weight:800}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tag{font-size:12px;color:#dbe7dc;border:1px solid var(--line);padding:5px 10px;border-radius:30px}
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.step:before{counter-increment:step;content:"0" counter(step);color:var(--green);font-weight:800}
+.step p{margin:4px 0 0;color:var(--muted)}
+.signal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.signal div{padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.green{background:var(--green)}.yellow{background:var(--amber)}.red{background:var(--red)}
+.contribution{border:1px solid #b6ff3b66;background:linear-gradient(145deg,#1a2a1b,#101712);padding:30px;border-radius:14px}
+.contribution p{color:#d2ddd3}.callout{border-left:3px solid var(--green);padding:14px 18px;background:#b6ff3b0c;color:var(--muted);margin-top:22px}
+footer{padding:38px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.contact a{color:var(--green);word-break:break-word}.price{font-size:32px;font-weight:800;color:var(--green)}
+@media(max-width:760px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#080d0b;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.signal{grid-template-columns:1fr}.hero{min-height:70vh}.hero:after{right:-300px}.meta{gap:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">STOP<span>LINE</span></a>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
+<div class="navlinks">
+<a href="#overview">Project</a><a href="#working">How It Works</a><a href="#services">Services</a><a href="#applications">Applications</a><a href="#contribution">My Contribution</a><a href="#contact">Contact</a>
+</div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+<div class="eyebrow">Individual student portfolio · Air University</div>
+<h1>Rida Rizwan<br><em>STOPLINE Project</em></h1>
+<p>Park smart. Park safe. A sensor-based parking distance assistance system developed as an ICT-enabled mechatronics project.</p>
+<div class="actions"><a class="btn" href="#overview">Explore Portfolio</a><a class="btn secondary" href="#contribution">View My Work</a></div>
+<div class="meta"><div><strong>2600801</strong>Registration number</div><div><strong>1st Semester</strong>BS Mechatronics Engineering</div><div><strong>Air University</strong>Islamabad, Pakistan</div></div>
+</div></section>
+
+<section id="overview"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">01 / Project Overview</div><h2>What is STOPLINE?</h2>
+<p>My name is Rida Rizwan. I am a first-semester BS Mechatronics Engineering student at Air University, Islamabad. Along with my project partner Aftab Hussain, I worked on STOPLINE for the course ICT-Enabled Mechatronic Systems.</p></div>
+<div class="grid">
+<div class="card"><div class="number">THE IDEA</div><h3>Smarter parking assistance</h3><p>STOPLINE helps a driver judge the remaining distance between a vehicle and an obstacle such as a wall or pillar. It is intended to reduce parking errors, bumper scratches and minor vehicle damage, especially in narrow garages and busy parking areas.</p></div>
+<div class="card"><div class="number">PROJECT STATUS</div><h3>Prototype and future scope</h3><p>The current project is a working single-bay benchtop prototype. The website also presents a proposed commercial design with one dedicated unit per parking bay. Multi-bay deployment and a cloud facility dashboard are future extensions.</p></div>
+</div>
+<div class="callout">The portfolio distinguishes the working prototype from proposed commercial features. The multi-bay system and cloud dashboard are presented as planned extensions, not as already deployed services.</div>
+</div></section>
+
+<section id="components"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">02 / Main Components</div><h2>Four parts. One decision.</h2><p class="lead">The prototype uses commonly available electronic components to sense distance and communicate parking guidance.</p></div>
+<div class="grid">
+<div class="card"><div class="number">01 / CONTROL</div><h3>ESP32</h3><p>The microcontroller acts as the system's brain. It reads the sensor measurement, selects the parking zone and controls the display and buzzer.</p></div>
+<div class="card"><div class="number">02 / SENSING</div><h3>HC-SR04 Ultrasonic Sensor</h3><p>It sends an ultrasonic pulse and measures the time taken for the echo to return, allowing the system to estimate the distance to an obstacle.</p></div>
+<div class="card"><div class="number">03 / DISPLAY</div><h3>OLED Display</h3><p>It shows the live distance and current parking zone so the driver can see the same guidance that the system is communicating.</p></div>
+<div class="card"><div class="number">04 / ALERT</div><h3>Buzzer</h3><p>It provides audible feedback. It stays silent when the vehicle is safely positioned and warns the driver as the vehicle gets closer.</p></div>
+</div></div></section>
+
+<section id="working"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">03 / Working Principle</div><h2>How the system works</h2><p class="lead">STOPLINE repeatedly measures the obstacle distance, processes the reading and gives visual and audible feedback.</p></div>
+<div class="steps">
+<div class="step"><div><h3>Distance sensing</h3><p>The HC-SR04 sends an ultrasonic pulse towards the obstacle and measures the time taken by the echo to return.</p></div></div>
+<div class="step"><div><h3>Signal processing</h3><p>The ESP32 receives the echo timing and calculates the distance. This measurement is repeated while the system is running.</p></div></div>
+<div class="step"><div><h3>Zone selection</h3><p>The ESP32 compares the measured distance with configured limits and selects the appropriate parking state.</p></div></div>
+<div class="step"><div><h3>Visual guidance</h3><p>The OLED displays the measured distance and selected zone, helping the driver judge the remaining gap.</p></div></div>
+<div class="step"><div><h3>Sound warning</h3><p>The buzzer gives an audible alert as the vehicle approaches the obstacle. The proposed commercial danger-state pattern is 0.5 seconds ON and 0.5 seconds OFF.</p></div></div>
+</div>
+<div class="signal">
+<div><span class="dot green"></span><b>GREEN — Ideal</b><p>Indicates a suitable parking position.</p></div>
+<div><span class="dot yellow"></span><b>YELLOW — Approaching</b><p>Indicates that the vehicle is getting closer.</p></div>
+<div><span class="dot red"></span><b>RED — Danger</b><p>Indicates that the vehicle is too close and should stop.</p></div>
+</div>
+<p class="callout">The exact distance limits are adjustable and should be calibrated for the parking bay and the vehicles using it.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">04 / Services</div><h2>What STOPLINE offers</h2><p class="lead">The website presents a service concept designed to scale from one garage bay to a complete parking facility.</p></div>
+<div class="grid">
+<div class="card"><h3>Per-Bay Parking Assistance</h3><p>Each parking bay is planned to have its own sensors, display and speaker so that guidance is specific to that bay.</p></div>
+<div class="card"><h3>Mirror-Friendly Guidance</h3><p>Simple colour and symbol cues: yellow arrow while approaching, green check at the ideal position and red X when too close.</p></div>
+<div class="card"><h3>Obstacle Warning</h3><p>An audible warning is intended to alert the driver in the danger state, using the repeating beep pattern described on the website.</p></div>
+<div class="card"><h3>Site Calibration</h3><p>Stop distances can be adjusted for the particular parking bay and vehicles, then checked with a real car.</p></div>
+<div class="card"><h3>Facility Dashboard</h3><p>An optional proposed cloud view for facility operators to monitor free bays, red alerts and unit health.</p></div>
+<div class="card"><h3>Installation & Maintenance</h3><p>The proposed service includes mounting, wiring, calibration, remote health checks, sensor cleaning and first-year support.</p></div>
+</div></div></section>
+
+<section id="applications"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">05 / Applications</div><h2>Where can it be used?</h2><p class="lead">STOPLINE is intended for locations where vehicles park close to walls, pillars and other obstacles.</p></div>
+<div class="grid">
+<div class="card"><h3>Hotels & Resorts</h3><p>To assist guests and valet drivers in parking areas.</p></div>
+<div class="card"><h3>Schools & Universities</h3><p>To provide clearer parking guidance across busy campuses.</p></div>
+<div class="card"><h3>Shopping Centres</h3><p>To help reduce scrapes in crowded basement and multi-level car parks.</p></div>
+<div class="card"><h3>Hospitals</h3><p>To support drivers in busy parking areas where clear guidance is useful.</p></div>
+<div class="card"><h3>Residential Complexes</h3><p>To assist with narrow home and apartment parking spaces.</p></div>
+<div class="card"><h3>Corporate Facilities</h3><p>To help reduce minor vehicle and property damage in office parking lots.</p></div>
+</div></div></section>
+
+<section id="website"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">06 / Website & Product Presentation</div><h2>Digital presence</h2><p class="lead">The STOPLINE website introduces the project as a smart parking assistance product and explains its purpose to potential users.</p></div>
+<div class="grid">
+<div class="card"><h3>Interactive home page</h3><p>Automotive-style design with the slogan “Park smart. Park safe.” and a 3D car scene with ultrasonic scan visuals.</p></div>
+<div class="card"><h3>Project information</h3><p>About section introduces the student creators, project purpose, prototype status and commercial direction.</p></div>
+<div class="card"><h3>Product explanation</h3><p>Dedicated sections describe the electronic components, working principle, services and practical applications.</p></div>
+<div class="card"><h3>Pricing & contact</h3><p>The website shows an indicative price of PKR 30,000 per bay, one time, and provides contact details for enquiries.</p></div>
+</div>
+<div class="callout"><b>Indicative website price:</b> PKR 30,000 per bay. The final price depends on the number of bays, cabling and site survey; it is not a confirmed quotation.</div>
+</div></section>
+
+<section id="contribution"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">07 / Individual Contribution</div><h2>My role in the project</h2></div>
+<div class="contribution"><div class="number">MY RESPONSIBILITIES</div><h3>My main responsibilities included editing and refining the STOPLINE website, rectifying connection-related issues in the prototype, and preparing the business proposal. I reviewed the circuit connections and worked on correcting them so the components could operate as intended. I also improved the website content and presentation to explain the project more clearly. In addition, I prepared the business proposal covering the product concept, intended users, services, applications and commercial presentation.</h3><p>My main responsibilities included editing and refining the STOPLINE website, rectifying connection-related issues in the prototype, and preparing the business proposal. I reviewed the circuit connections and worked on correcting them so the components could operate as intended. I also improved the website content and presentation to explain the project more clearly. In addition, I prepared the business proposal covering the product concept, intended users, services, applications and commercial presentation.</p></div>
+<div class="section-intro" style="margin-top:42px"><div class="eyebrow">TEAMWORK</div><h3>Collaborative project</h3><p>STOPLINE was developed through teamwork. My partner, Aftab Hussain (Registration No. 2600858), contributed in a separate set of responsibilities. Together, we worked towards presenting and developing the project.</p></div>
+</div></section>
+
+<section id="learning"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">08 / Learning Outcomes</div><h2>What I learned</h2></div>
+<div class="grid">
+<div class="card"><h3>Technical understanding</h3><p>Understanding how sensors, a microcontroller, a display and an alert device can work together in a mechatronic system.</p></div>
+<div class="card"><h3>Problem solving</h3><p>Connecting a practical everyday problem with an electronic prototype and a possible product solution.</p></div>
+<div class="card"><h3>Communication</h3><p>Explaining a technical concept through a website, project sections and a clear product presentation.</p></div>
+<div class="card"><h3>Future development</h3><p>Recognising the importance of testing, calibration, reliability and further development before commercial deployment.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="section-intro"><div class="eyebrow">09 / Contact</div><h2>Get in touch</h2><p class="lead">For project information and enquiries, use the contact details below.</p></div>
+<div class="grid">
+<div class="card contact"><h3>Rida Rizwan</h3><p>Registration No. 2600801</p><p><a href="mailto:2600801@students.au.edu.pk">2600801@students.au.edu.pk</a></p><p>03289315468</p><p><a href="https://github.com/rida_techlab" target="_blank" rel="noopener">GitHub: rida_techlab</a></p></div>
+<div class="card contact"><h3>Project Partner</h3><p>Aftab Hussain · 2600858</p><p><a href="mailto:2600858@students.au.edu.pk">2600858@students.au.edu.pk</a></p><p>Air University, Islamabad</p><p>Supervisor: Sir Umer Farooq</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 STOPLINE · Student project portfolio · Air University, Islamabad</div></footer>
+</body></html>
